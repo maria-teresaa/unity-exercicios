@@ -1,7 +1,7 @@
 using UnityEngine;
 using TMPro;
 
-public class mover_nivel_2 : MonoBehaviour
+public class mover_nivel2 : MonoBehaviour
 {
     public Rigidbody grossao;
     public TMP_Text Vida;
@@ -13,10 +13,10 @@ public class mover_nivel_2 : MonoBehaviour
     void Update()
     {
         grossao.AddForce(0,0,15);
-        if(Input.touchCount>0)
+        if (Input.touchCount > 0)
         {
-           Touch toque=Input.GetTouch(0);
-           if (toque.position.x < Screen.width / 2)
+            Touch toque=Input.GetTouch(0);
+            if (toque.position.x < Screen.width / 2)
             {
                 grossao.AddForce(-55,0,0);
             }
@@ -29,11 +29,10 @@ public class mover_nivel_2 : MonoBehaviour
         {
             FindAnyObjectByType<controlador2>().restart();
         }
-        
     }
     private void OnCollisionEnter (Collision barreira)
     {
-        if (barreira.gameObject.tag == "barreiras")
+        if (barreira.gameObject.tag == "barreira")
         {
             Vida.text=(int.Parse(Vida.text)-1).ToString();
             if (int.Parse(Vida.text) <= 0)
@@ -44,7 +43,7 @@ public class mover_nivel_2 : MonoBehaviour
         }
         if (barreira.gameObject.tag == "fim")
         {
-            FindAnyObjectByType<controlador2>().proximo();
+            FindAnyObjectByType<controlador2>().win();
         }
     }
     private void OnTriggerEnter (Collider moeda)

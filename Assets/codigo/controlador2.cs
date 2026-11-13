@@ -9,7 +9,7 @@ public class controlador2 : MonoBehaviour
     {
         SceneManager.LoadScene("nivel 2");
     }
-    public void proximo()
+    public void win()
     {
        SceneManager.LoadScene("menu");
     }

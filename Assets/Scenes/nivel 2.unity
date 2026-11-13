@@ -1328,6 +1328,50 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8787734861176722040, guid: 5f1ca100fc2d1994dbe50f87e5f07a23, type: 3}
   m_PrefabInstance: {fileID: 23049241}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &715029533
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 715029534}
+  - component: {fileID: 715029535}
+  m_Layer: 0
+  m_Name: controlador
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &715029534
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 715029533}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1504016073}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &715029535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 715029533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9986208c1f39f294abf0aa7a32a4f21a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::controlador2
 --- !u!4 &727515780 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3657978178304599817, guid: c8a2c59ea467c7a40b7318952e41dd53, type: 3}
@@ -2701,8 +2745,8 @@ GameObject:
   - component: {fileID: 1504016071}
   - component: {fileID: 1504016070}
   - component: {fileID: 1504016069}
-  - component: {fileID: 1504016075}
   - component: {fileID: 1504016074}
+  - component: {fileID: 1504016075}
   m_Layer: 0
   m_Name: jogador
   m_TagString: Untagged
@@ -2827,7 +2871,8 @@ Transform:
   m_LocalPosition: {x: -4.02, y: 1.2, z: 22.72}
   m_LocalScale: {x: 1.4, y: 1.4, z: 1.4}
   m_ConstrainProportionsScale: 1
-  m_Children: []
+  m_Children:
+  - {fileID: 715029534}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!82 &1504016074
@@ -2936,7 +2981,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1504016067}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aaed8c6cb54ce8d4c971224878063b18, type: 3}
+  m_Script: {fileID: 11500000, guid: 4b54fd096f6e5574e88a65de1a83e534, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
   grossao: {fileID: 1504016069}
